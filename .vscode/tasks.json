@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Amayra School Website",
+			"type": "shell",
+			"command": "$env:DATABASE_URL='file:./dev.db'; npm.cmd run dev",
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
