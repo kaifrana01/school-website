@@ -16,14 +16,14 @@ export type PageContent = {
   cta?: { label: string; href: string; note: string };
 };
 
-const image = (photo: string) => `https://images.unsplash.com/${photo}?auto=format&fit=crop&w=1400&q=85`;
+const image = (photo: string) => `/school-photos/${photo}.jpg`;
 
 export const pageContent: Record<string, PageContent> = {
   "about/profile": {
     section: "About the school",
     title: "Learning that begins with joy",
     subtitle: "Amayra Public School welcomes children from Nursery through Class 8, with learning shaped around joy, safety and academic curiosity.",
-    image: "/school-photos/school-community.jpeg",
+    image: "/school-photos/news-photo-01.jpg",
     intro: "Amayra Public School supports children from their first playful explorations through the growing independence of middle school. The pathway is designed for ages 2 to 14 and is organised across three learning wings.",
     highlights: [
       { title: "Nursery–Class 8", body: "A learning pathway from early years through middle school", label: "Our classes" },
@@ -41,7 +41,7 @@ export const pageContent: Record<string, PageContent> = {
     section: "About the school",
     title: "Come and discover Amayra",
     subtitle: "A campus visit gives your family time to see the school and talk with our team.",
-    image: "/school-photos/school-opening-ceremony.jpeg",
+    image: "/school-photos/news-photo-02.jpg",
     intro: "Families can book a campus tour during the school term. It is an opportunity to ask questions, understand the learning approach and consider the right next step for your child.",
     highlights: [
       { title: "Book a tour", body: "Arrange a campus walkthrough at a time that suits your family", label: "Visit" },
@@ -58,7 +58,7 @@ export const pageContent: Record<string, PageContent> = {
     section: "About the school",
     title: "Joy, safety and academic curiosity",
     subtitle: "A learning approach that helps children explore, build foundations and think deeply.",
-    image: image("photo-1503676260728-1c00da094a0b"),
+    image: image("news-photo-05"),
     intro: "Amayra's approach is centred on children learning with joy, feeling safe and growing their academic curiosity. Each wing supports a different part of that journey.",
     highlights: [
       { title: "Joy", body: "Make room for play, movement and creativity", label: "Early Years" },
@@ -74,10 +74,10 @@ export const pageContent: Record<string, PageContent> = {
     section: "Our owner",
     title: "A welcome from our owner",
     subtitle: "A school built on care, curiosity and purposeful learning.",
-    image: "/school-photos/school-owner-portrait.jpeg",
+    image: "/school-photos/news-photo-03.jpg",
     supportingImages: [
       {
-        src: "/school-photos/school-owner-at-gathering.jpeg",
+        src: "/school-photos/news-photo-04.jpg",
         alt: "Amayra Public School owner in a candid portrait",
         caption: "Another moment with the owner",
       },
@@ -98,7 +98,7 @@ export const pageContent: Record<string, PageContent> = {
     section: "About the school",
     title: "Three wings, one learning journey",
     subtitle: "Early Years, Primary and Middle provide a connected pathway from Nursery through Class 8.",
-    image: image("photo-1461896836934-ffe607ba8211"),
+    image: image("news-photo-06"),
     intro: "Amayra Public School organises its Nursery to Class 8 pathway into three learning wings. Each one reflects how children learn and grow at different stages.",
     highlights: [
       { title: "Early Years", body: "Play, movement and creativity build confidence", label: "Explore" },
@@ -115,7 +115,7 @@ export const pageContent: Record<string, PageContent> = {
     section: "Academics",
     title: "A pathway from Nursery to Class 8",
     subtitle: "Learning grows from playful exploration to strong foundations and critical thinking.",
-    image: image("photo-1509062522246-3755977927d7"),
+    image: image("news-photo-07"),
     intro: "Amayra Public School welcomes learners from Nursery through Class 8, for ages 2 to 14. Its Early Years, Primary and Middle wings reflect a gradual progression in how children explore and learn.",
     highlights: [
       { title: "Early Years", body: "Play-based exploration, movement and creativity", label: "Discover" },
@@ -131,7 +131,7 @@ export const pageContent: Record<string, PageContent> = {
     section: "Academics",
     title: "Family information",
     subtitle: "Our school team can answer questions about attendance, student routines and day-to-day expectations.",
-    image: image("photo-1427504494785-3a9ca7044f45"),
+    image: image("news-photo-08"),
     intro: "Families sometimes need details about attendance, absence reporting or the school day. Contact the office for the current guidance that applies to your child.",
     highlights: [
       { title: "Attendance", body: "Ask the school office about the current attendance guidance", label: "Get guidance" },
@@ -148,7 +148,7 @@ export const pageContent: Record<string, PageContent> = {
     section: "Academics",
     title: "Questions, ideas and discovery",
     subtitle: "Middle-wing learning encourages students to test ideas and explain their reasoning across STEM, languages and more.",
-    image: image("photo-1532094349884-543bc11b234d"),
+    image: image("news-photo-09"),
     intro: "Academic curiosity grows when children can ask questions, explore possibilities and make sense of what they discover. Amayra's learning approach encourages this progression across its three wings.",
     highlights: [
       { title: "Ask", body: "Begin with questions about how things work", label: "Curiosity" },
@@ -164,7 +164,7 @@ export const pageContent: Record<string, PageContent> = {
     section: "Programs",
     title: "Early exploration through play",
     subtitle: "Play, movement and creativity help young learners build confidence and try new things.",
-    image: image("photo-1503454537195-1dcabb73ffb9"),
+    image: image("news-photo-10"),
     intro: "Amayra describes Early Years learning as play-based. Exploration and creative experiences give children opportunities to discover, participate and grow in confidence.",
     highlights: [
       { title: "Play", body: "Explore ideas in a joyful, age-aware way", label: "Discover" },
@@ -181,7 +181,7 @@ export const pageContent: Record<string, PageContent> = {
     section: "Programs",
     title: "Critical thinking and STEM",
     subtitle: "Older students are encouraged to ask questions, test ideas and explain their reasoning.",
-    image: image("photo-1581091226825-a6a2a5aee158"),
+    image: image("news-photo-11"),
     intro: "The Middle wing builds academic curiosity through critical thinking across STEM, languages and more. The emphasis is on exploring ideas and understanding how to reason about them.",
     highlights: [
       { title: "Ask questions", body: "Identify what you want to understand", label: "Curiosity" },
@@ -198,7 +198,7 @@ export const pageContent: Record<string, PageContent> = {
     section: "Programs",
     title: "Foundational skills and creativity",
     subtitle: "Patient support for literacy and numeracy gives children a secure base for future learning.",
-    image: image("photo-1501386761578-eac5c94b800a"),
+    image: image("news-photo-12"),
     intro: "A secure foundation helps children take on new learning with confidence. Amayra highlights literacy and numeracy, taught with patience, as central to the Primary wing.",
     highlights: [
       { title: "Literacy", body: "Build language and reading foundations", label: "Communicate" },
@@ -214,7 +214,7 @@ export const pageContent: Record<string, PageContent> = {
     section: "Admissions",
     title: "Four simple steps to join Amayra",
     subtitle: "A clear process gives your family time to ask questions and feel at ease.",
-    image: image("photo-1529390079861-591de354faf5"),
+    image: image("news-photo-13"),
     intro: "Admissions are open to enquiries for Nursery through Class 8. The school team guides families from a first campus tour to registration.",
     highlights: [
       { title: "Book a tour", body: "Arrange a campus walkthrough during the school term", label: "Step 01" },
@@ -232,7 +232,7 @@ export const pageContent: Record<string, PageContent> = {
     section: "Campus life",
     title: "A school built on care and curiosity",
     subtitle: "Children are encouraged to explore, build skills and think about the world around them.",
-    image: image("photo-1501386761578-eac5c94b800a"),
+    image: image("news-photo-14"),
     intro: "Amayra's public information focuses on a learning experience where children feel safe, known and encouraged. Learning develops from play and creativity to foundational skills and critical thinking.",
     highlights: [
       { title: "Explore", body: "Early learners build confidence through play and creativity", label: "Early Years" },
@@ -249,7 +249,7 @@ export const pageContent: Record<string, PageContent> = {
     section: "Campus life",
     title: "Growing through the Middle wing",
     subtitle: "Older learners are encouraged to think critically and explain their reasoning.",
-    image: image("photo-1529390079861-591de354faf5"),
+    image: image("news-photo-01"),
     intro: "As children grow, they are invited to ask questions, test ideas and share how they reached their conclusions across STEM, languages and more.",
     highlights: [
       { title: "Think critically", body: "Consider ideas and ask thoughtful questions", label: "Explore" },

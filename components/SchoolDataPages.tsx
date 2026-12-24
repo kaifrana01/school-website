@@ -36,7 +36,7 @@ function useRemoteList<T>(url: string, fallbackMessage: string) {
 export function FacultyDirectory() {
   return (
     <>
-      <PageHeader section="Academics" title="A learning approach for every wing" subtitle="Play-based exploration, foundational learning and critical thinking support the Nursery to Class 8 pathway." breadcrumbs={["Academics", "Teaching approach"]} image="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=1400&q=85" />
+      <PageHeader section="Academics" title="A learning approach for every wing" subtitle="Play-based exploration, foundational learning and critical thinking support the Nursery to Class 8 pathway." breadcrumbs={["Academics", "Teaching approach"]} image="/school-photos/news-photo-08.jpg" />
       <main className="section-padding bg-white"><div className="container-shell grid gap-5 md:grid-cols-3">
         {[
           ["Early Years", "Play, movement and creativity help young learners build confidence and try new things."],
@@ -51,7 +51,7 @@ export function FacultyDirectory() {
 export function TimingsPage() {
   return (
     <>
-      <PageHeader section="Contact" title="Office hours" subtitle="The front desk and admissions office are available during the hours below." breadcrumbs={["Contact", "Office hours"]} image="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1400&q=85" />
+      <PageHeader section="Contact" title="Office hours" subtitle="The front desk and admissions office are available during the hours below." breadcrumbs={["Contact", "Office hours"]} image="/school-photos/news-photo-09.jpg" />
       <main className="section-padding bg-white"><div className="container-shell">
         <Reveal><article className="max-w-2xl rounded-3xl border border-slate-200 bg-canvas p-7 sm:p-9"><span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-amber/20 text-amber-800"><Clock3 size={22} /></span><h2 className="mt-5 font-display text-2xl font-extrabold text-navy">Monday to Saturday</h2><p className="mt-2 text-lg font-semibold text-slate-600">8:30 AM to 3:30 PM</p><p className="mt-4 text-sm leading-6 text-slate-500">These are office hours. Please contact the school to confirm student-day timings and any schedule changes.</p><a href="/contact" className="mt-5 inline-flex items-center gap-2 text-sm font-extrabold text-navy">Contact the school <ArrowRight size={15} /></a></article></Reveal>
       </div></main>
@@ -68,7 +68,7 @@ export function FAQDirectory() {
   const filtered = items.filter((item) => (category === "All" || item.category === category) && `${item.question} ${item.answer}`.toLowerCase().includes(search.toLowerCase()));
   return (
     <>
-      <PageHeader section="Admissions" title="Questions parents often ask" subtitle="Search school information by topic, or ask us directly if you need more help." breadcrumbs={["Admissions", "Parent FAQs"]} image="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1400&q=85" />
+      <PageHeader section="Admissions" title="Questions parents often ask" subtitle="Search school information by topic, or ask us directly if you need more help." breadcrumbs={["Admissions", "Parent FAQs"]} image="/school-photos/news-photo-10.jpg" />
       <main className="section-padding bg-white"><div className="container-shell">
         <div className="mx-auto max-w-3xl text-center"><p className="eyebrow">Parent help desk</p><h2 className="heading-display mt-2 text-3xl font-extrabold">Find the answer you need</h2></div>
         <div className="mx-auto mt-7 flex max-w-3xl flex-col gap-3 sm:flex-row"><label className="relative flex-1"><Search className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400" size={17} /><input value={search} onChange={(event) => setSearch(event.target.value)} aria-label="Search parent FAQs" className="field pl-11" placeholder="Search admissions, learning, office hours…" /></label><select value={category} onChange={(event) => setCategory(event.target.value)} aria-label="Filter FAQs by category" className="field sm:w-52">{categories.map((item) => <option key={item}>{item}</option>)}</select></div>
@@ -96,7 +96,7 @@ export function GalleryDirectory() {
   }, [selected]);
   return (
     <>
-      <PageHeader section="Campus life" title="Little moments, big memories" subtitle="A visual diary of learning, making and celebrating together." breadcrumbs={["Campus Life", "Gallery"]} image="/school-photos/school-community.jpeg" />
+      <PageHeader section="Campus life" title="Little moments, big memories" subtitle="A visual diary of learning, making and celebrating together." breadcrumbs={["Campus Life", "Gallery"]} image="/school-photos/news-photo-01.jpg" />
       <main className="section-padding bg-white"><div className="container-shell">
         <div className="flex flex-wrap gap-2">{categories.map((item) => <button key={item} onClick={() => setCategory(item)} className={`rounded-full px-4 py-2.5 text-xs font-bold transition ${category === item ? "bg-navy text-white" : "border border-slate-200 text-slate-600 hover:border-amber"}`}>{item}</button>)}</div>
         {error && <p role="status" className="mt-5 rounded-xl bg-amber-50 p-4 text-sm text-amber-800">{error}</p>}
@@ -122,7 +122,7 @@ function NewsFeedContent() {
   const filtered = items.filter((item) => (category === "All" || item.category === category) && `${item.title} ${item.summary || item.description} ${item.content}`.toLowerCase().includes(query.toLowerCase()));
   return (
     <>
-      <PageHeader section="News & notices" title="A school community in the know" subtitle="Important updates, stories and dates from Amayra Public School." breadcrumbs={["News & Notices"]} image="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1400&q=85" />
+      <PageHeader section="News & notices" title="A school community in the know" subtitle="Important updates, stories and dates from Amayra Public School." breadcrumbs={["News & Notices"]} image="/school-photos/news-photo-11.jpg" />
       <main className="section-padding bg-white"><div className="container-shell">
         <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end"><div><p className="eyebrow">Latest updates</p><h2 className="heading-display mt-2 text-3xl font-extrabold">News from our school</h2></div><label className="relative"><Search className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" size={15} /><input value={query} onChange={(event) => setQuery(event.target.value)} className="field h-11 pl-9 text-sm md:w-72" placeholder="Search notices" aria-label="Search notices" /></label></div>
         <div className="mt-5 flex flex-wrap gap-2">{categories.map((item) => <button key={item} onClick={() => setCategory(item)} className={`rounded-full px-4 py-2 text-xs font-bold ${category === item ? "bg-navy text-white" : "border border-slate-200 text-slate-600 hover:border-amber"}`}>{item}</button>)}</div>
@@ -169,7 +169,7 @@ export function UniformTransportGuide() {
   const Icon = current.icon;
   return (
     <>
-      <PageHeader section="Admissions" title="School-day information" subtitle="Contact the school team to confirm current routines, uniform details and transport options." breadcrumbs={["Admissions", "School-day information"]} image="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1400&q=85" />
+      <PageHeader section="Admissions" title="School-day information" subtitle="Contact the school team to confirm current routines, uniform details and transport options." breadcrumbs={["Admissions", "School-day information"]} image="/school-photos/news-photo-12.jpg" />
       <main className="section-padding bg-white"><div className="container-shell grid gap-8 lg:grid-cols-[.7fr_1.3fr]">
         <div><p className="eyebrow">Family information</p><h2 className="heading-display mt-2 text-3xl font-extrabold">Get the latest details from our team</h2><p className="mt-3 text-sm leading-6 text-slate-500">Select a topic. For current policies, schedules and availability, please contact the school directly.</p><div role="tablist" aria-label="School-day information" className="mt-6 grid gap-2">{Object.keys(panels).map((item) => <button key={item} role="tab" aria-selected={tab === item} onClick={() => setTab(item)} className={`rounded-xl px-4 py-3 text-left text-sm font-bold transition ${tab === item ? "bg-navy text-white" : "border border-slate-200 text-slate-600 hover:border-amber"}`}>{item}</button>)}</div></div>
         <div role="tabpanel" className="rounded-3xl border border-slate-200 bg-canvas p-6 sm:p-9"><div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-amber/20 text-amber-800"><Icon size={25} /></div><h3 className="mt-6 font-display text-2xl font-extrabold text-navy">{current.title}</h3><p className="mt-3 text-sm leading-7 text-slate-500">{current.body}</p><ul className="mt-6 space-y-3">{current.items.map((item) => <li key={item} className="flex gap-3 text-sm leading-6 text-slate-700"><span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-emerald-700"><Check size={12} /></span>{item}</li>)}</ul><a href="/contact" className="mt-7 inline-flex items-center gap-2 text-sm font-extrabold text-navy">Ask the school office <ArrowRight size={15} /></a></div>
@@ -207,7 +207,7 @@ export function ContactPage() {
 
   return (
     <>
-      <PageHeader section="Contact" title="We&apos;d love to hear from you" subtitle="Connect with our school team about admissions, campus visits or any other question." breadcrumbs={["Contact Us"]} image="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1400&q=85" />
+      <PageHeader section="Contact" title="We&apos;d love to hear from you" subtitle="Connect with our school team about admissions, campus visits or any other question." breadcrumbs={["Contact Us"]} image="/school-photos/news-photo-13.jpg" />
       <main className="section-padding bg-white"><div className="container-shell grid items-start gap-8 lg:grid-cols-[.85fr_1.15fr]">
         <div><p className="eyebrow">Contact the school</p><h2 className="heading-display mt-2 text-3xl font-extrabold">Let&apos;s start a conversation</h2><p className="mt-3 text-sm leading-6 text-slate-500">Our office can help with enrollment, transfers, campus visits and questions about learning.</p>
           <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
@@ -228,7 +228,7 @@ export function ContactPage() {
 export function ApplyPage() {
   return (
     <>
-      <PageHeader section="Admissions" title="Begin your family's school journey" subtitle="Send an enquiry to our admissions team. We’ll guide you through class placement and next steps." breadcrumbs={["Admissions", "Apply / Enquire"]} image="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1400&q=85" />
+      <PageHeader section="Admissions" title="Begin your family's school journey" subtitle="Send an enquiry to our admissions team. We’ll guide you through class placement and next steps." breadcrumbs={["Admissions", "Apply / Enquire"]} image="/school-photos/news-photo-14.jpg" />
       <main className="section-padding bg-canvas"><div className="container-shell grid items-start gap-10 lg:grid-cols-[.8fr_1.2fr]"><div><p className="eyebrow">A helpful first step</p><h2 className="heading-display mt-2 text-3xl font-extrabold">Admission enquiries for Nursery to Class 8</h2><p className="mt-4 text-sm leading-7 text-slate-500">Share your child&apos;s details, age and the class you are considering. The admissions team will guide you about enrollment, current availability and next steps.</p><ol className="mt-7 space-y-4">{["Book a campus tour", "Submit the admission enquiry form", "Meet with the school team", "Complete the requested documents and registration"].map((item, index) => <li key={item} className="flex items-center gap-3 text-sm font-semibold text-slate-700"><span className="flex h-8 w-8 items-center justify-center rounded-full bg-amber/20 text-xs font-black text-amber-800">0{index + 1}</span>{item}</li>)}</ol></div><AdmissionForm /></div></main>
     </>
   );

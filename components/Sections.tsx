@@ -12,11 +12,11 @@ type GalleryItem = { id: string; title: string; category: string; imageUrl: stri
 type FAQ = { id: string; question: string; answer: string; category: string };
 
 const heroPhotos = [
-  { src: "/school-photos/school-community.jpeg", alt: "Amayra students gathered together on campus" },
-  { src: "/school-photos/school-procession-front.webp", alt: "AI-generated illustration depicting students in a school procession" },
-  { src: "/school-photos/teacher-guided-learning.jpeg", alt: "A teacher supporting students during an outdoor learning activity" },
-  { src: "/school-photos/site-setup-settings.png", alt: "Screenshot of the school's website build and deployment settings" },
-  { src: "/school-photos/independence-day-banner-pair.webp", alt: "AI-generated illustration depicting students holding an Amayra Public School Independence Day banner" },
+  { src: "/school-photos/news-photo-01.jpg", alt: "Amayra Public School Annual Day 2026 celebration" },
+  { src: "/school-photos/news-photo-02.jpg", alt: "Amayra Public School Annual Day 2026 celebration" },
+  { src: "/school-photos/news-photo-03.jpg", alt: "Amayra Public School Annual Day 2026 celebration" },
+  { src: "/school-photos/news-photo-04.jpg", alt: "Amayra Public School Annual Day 2026 celebration" },
+  { src: "/school-photos/news-photo-05.jpg", alt: "Amayra Public School Annual Day 2026 celebration" },
 ];
 
 function SectionHeading({ eyebrow, title, copy, light = false }: { eyebrow: string; title: string; copy?: string; light?: boolean }) {
@@ -44,7 +44,7 @@ export function Hero() {
   return (
     <section className="relative overflow-hidden bg-navy">
       <div className="absolute inset-0">
-        <img src="/school-photos/school-procession-front.webp" alt="" className="h-full w-full object-cover opacity-[.19]" />
+        <img src="/school-photos/news-photo-01.jpg" alt="" className="h-full w-full object-cover opacity-[.19]" />
         <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/95 to-navy/45" />
       </div>
       <div className="container-shell relative grid min-h-[620px] items-center gap-10 py-16 lg:grid-cols-[1.05fr_.95fr] lg:py-20">
@@ -96,7 +96,7 @@ export function About() {
       <div className="container-shell grid items-center gap-14 lg:grid-cols-2">
         <div className="relative">
           <div className="overflow-hidden rounded-[2rem]">
-            <img src="/school-photos/courtyard-learning.jpeg" alt="Amayra students learning together in the school courtyard" className="h-[460px] w-full object-cover" />
+            <img src="/school-photos/news-photo-06.jpg" alt="Amayra Public School Annual Day 2026 celebration" className="h-[460px] w-full object-cover" />
           </div>
           <div className="absolute -bottom-5 right-4 max-w-[250px] rounded-2xl border border-slate-100 bg-white p-4 shadow-soft sm:p-5">
             <p className="font-display text-2xl font-black text-navy">Every child</p>
@@ -172,7 +172,7 @@ export function NoticeBoard() {
   return (
     <section id="notices" className="section-padding bg-canvas">
       <div className="container-shell grid gap-12 lg:grid-cols-[.72fr_1.28fr]">
-        <div><SectionHeading eyebrow="Stay in the loop" title="Good things are happening here." copy="The latest updates and important dates for our school community." /><a href="#admissions" className="mt-6 inline-flex items-center gap-2 text-sm font-extrabold text-navy">Contact the school office <ArrowRight size={16} /></a><div className="mt-8 hidden overflow-hidden rounded-3xl lg:block"><img src="/school-photos/teacher-guided-learning.jpeg" alt="A teacher supporting students during an outdoor learning activity" className="h-52 w-full object-cover" /></div></div>
+        <div><SectionHeading eyebrow="Stay in the loop" title="Good things are happening here." copy="The latest updates and important dates for our school community." /><a href="#admissions" className="mt-6 inline-flex items-center gap-2 text-sm font-extrabold text-navy">Contact the school office <ArrowRight size={16} /></a><div className="mt-8 hidden overflow-hidden rounded-3xl lg:block"><img src="/school-photos/news-photo-07.jpg" alt="Amayra Public School Annual Day 2026 celebration" className="h-52 w-full object-cover" /></div></div>
         <div className="space-y-3">
           {error && <p role="status" className="rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-800">{error}</p>}
           {!notices.length && !error && <div className="rounded-2xl border border-slate-200 bg-white p-6 text-sm text-slate-500">Loading the latest notices…</div>}
